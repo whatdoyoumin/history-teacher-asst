@@ -1,0 +1,263 @@
+RECURSIVE CHARACTER TEXT SPLITTER INSPECTION
+===========================================
+Chunk size: 1200 chars (~600 tokens)
+Chunk overlap: 200 chars
+Total chunks: 28564
+Total tokens: 7,402,870
+Average tokens per chunk: 259.2
+
+
+============================================================
+DOCUMENT TYPE: ARTICLE
+Count: 3786 chunks
+Avg tokens: 216.1
+============================================================
+
+--- CHUNK 1 ---
+Source: Roots Website
+Title: High Leaps And Clashing Cymbals
+Tokens: 276
+Chunk Type: recursive_split
+Chunk Index: 0
+Separators found: sentences, lines
+Content:
+TL;DR
+A mythical creature from ancient Chinese mythology that found expression through a ritual dance in Hakka culture struggles to find its place in the modern city-state.
+MUSESG Volume 16 Issue 2 - July 2023
+Text by Angela Sim, Heritage Researcher
+Read the full MUSE SG Vol 16, Issue 2
+Image above: Performers of the traditional Hakka qilin dance demonstrating the Sitting Horse (å››å¹³é©¬; si ping ma) stance. Courtesy of Edmund Lau, Yan Wong Cultural Troupe Singapore
+According to popular l...
+--------------------------------------------------
+
+--- CHUNK 2 ---
+Source: Roots Website
+Title: High Leaps And Clashing Cymbals
+Tokens: 300
+Chunk Type: recursive_split
+Chunk Index: 1
+Separators found: sentences, lines
+Content:
+This beast is the qilin (éº’éºŸ), one of the four divine creatures in Chinese mythology alongside the turtle, phoenix and dragon. Legend has it that the qilin made its first appearance in the courtyard of the deity Huangdi (Yellow Emperor) in 2697 BCE.1
+Myriad Versions of the â€˜Chinese Unicorn'
+Like many mythological beasts, there is not one single, absolute description of the qilin. It has been depicted in diverse ways, depending on the source.2 The scholar, Jing Fang (77â€“37 BCE), describe...
+--------------------------------------------------
+
+--- CHUNK 3 ---
+Source: Roots Website
+Title: High Leaps And Clashing Cymbals
+Tokens: 202
+Chunk Type: recursive_split
+Chunk Index: 2
+Separators found: sentences, lines
+Content:
+The depiction of the qilin as a unicorn only began in the Qing dynasty (1644â€“1912). In the Ming era (1368â€“1644), it had been portrayed with scales covering its deerlike body.6 Though sometimes referred to in English sources as a â€˜Chinese unicorn', the qilin may be depicted with one, two or more horns. Contemporary depictions of the qilin usually feature it with one curved horn at the top of its head and two or more smaller horns down its back.
+Possessing the head of a dragon, the tail of ...
+--------------------------------------------------
+
+--- CHUNK 4 ---
+Source: Roots Website
+Title: High Leaps And Clashing Cymbals
+Tokens: 246
+Chunk Type: recursive_split
+Chunk Index: 3
+Separators found: sentences, lines
+Content:
+Qilin: Here, There and Everywhere
+In Ming-dynasty China (1368â€“1644), nobility and the emperor's sons-in-law wore badges depicting revered, mythical creatures such as the qilin. These badges were also awarded to those who had proven themselves with meritorious or special service. During the reign of Qing Emperor Kangxi (r. 1661â€“1722), the qilin became the emblem of first-rank military officers.8 Each mythical animal of the military rank insignia is said to symbolise the degree of the wearer'...
+--------------------------------------------------
+
+--- CHUNK 5 ---
+Source: Roots Website
+Title: High Leaps And Clashing Cymbals
+Tokens: 210
+Chunk Type: recursive_split
+Chunk Index: 4
+Separators found: sentences, lines
+Content:
+Closer to home, the qilin can be seen on the tok wi, a piece of embroidered fabric that is draped over an ancestral altar in Hokkien and Chinese Peranakan homes. Sacred auspicious animals like the qilin are common imagery depicted on the tok wi. The fabric consists of two main sections: an upper panel and a longer lower panel. The former represents life after death while the latter symbolises life in the physical world.13
+Interestingly, the mythical qilin also appears in contemporary popular cu...
+--------------------------------------------------
+
+... and 3781 more chunks of type article
+
+
+============================================================
+DOCUMENT TYPE: TEXTBOOK
+Count: 626 chunks
+Avg tokens: 290.0
+============================================================
+
+--- CHUNK 1 ---
+Source: Sec1
+Title: No title
+Tokens: 21
+Chunk Type: full_page
+Chunk Index: N/A
+Separators found: lines
+Content:
+SECONDARY ONE
+SINGAPORE
+A Journey Through Time, 
+1299–1970s
+--------------------------------------------------
+
+--- CHUNK 2 ---
+Source: Sec1
+Title: No title
+Tokens: 251
+Chunk Type: full_page
+Chunk Index: N/A
+Separators found: sentences, lines
+Content:
+ 2021 Curriculum Planning & Development Division
+Ministry of Education, Singapore
+51 Grange Road
+Singapore 249564
+Published by
+Star Publishing Pte Ltd
+115A Commonwealth Drive, #05-12  
+Singapore 149596  
+Tel: (65) 6479 6800
+Website: www.starpub.com.sg  
+Email: contactus@starpub.com.sg
+First published 2021
+Reprinted 2022
+Reprinted 2024
+Reprinted 2025
+ALL RIGHTS RESERVED. No part of this publication may be 
+reproduced, stored in a retrieval system, or transmitted in any 
+form or by any means, elec...
+--------------------------------------------------
+
+--- CHUNK 3 ---
+Source: Sec1
+Title: No title
+Tokens: 595
+Chunk Type: full_page
+Chunk Index: N/A
+Separators found: sentences, lines
+Content:
+Preface
+You are about to embark on an exciting journey through the past! Far from being just fun facts and dates, history 
+is alive and all around us. Look around you and the Singapore you are living in today – you can find traces of the 
+past in buildings, places, names and even objects. The study of history allows us to make sense of the past and draw 
+connections to the present.
+Have you ever wondered how Singapore came to be? 
+This book takes you on a journey to uncover Singapore’s developme...
+--------------------------------------------------
+
+--- CHUNK 4 ---
+Source: Sec1
+Title: No title
+Tokens: 572
+Chunk Type: full_page
+Chunk Index: N/A
+Separators found: sentences, lines
+Content:
+How to Use This Book 
+In each chapter, interwoven in the content are historical concepts, skills and activities that can guide you in 
+answering the inquiry question.
+Features to Guide  Features to Guide  
+and Consolidate Learningand Consolidate Learning
+Chapter Inquiry
+The key question provides 
+a focal point for you to 
+investigate the chapter topic.
+Timeline  
+The timeline helps you understand key events and developments 
+that took place in Singapore and beyond. You will see the 
+sequence of ...
+--------------------------------------------------
+
+--- CHUNK 5 ---
+Source: Sec1
+Title: No title
+Tokens: 256
+Chunk Type: recursive_split
+Chunk Index: 0
+Separators found: sentences, lines
+Content:
+Features to Develop Skills  Features to Develop Skills  
+and Conceptual Understandingand Conceptual Understanding
+Case Investigation
+This feature explores historical 
+issues using a range of sources, 
+allowing you to engage in a 
+short inquiry task related to  
+the chapter inquiry.
+Sources
+Sources are used to illustrate people’s experiences or 
+perspectives. The accompanying questions guide you in 
+examining these sources more closely.  
+Learn a Skill
+This feature introduces the 
+skills of histo...
+--------------------------------------------------
+
+... and 621 more chunks of type textbook
+
+
+============================================================
+DOCUMENT TYPE: INFOPEDIA
+Count: 24152 chunks
+Avg tokens: 265.1
+============================================================
+
+--- CHUNK 1 ---
+Source: Singapore Infopedia
+Title: Blue-throated bee-eater
+Tokens: 279
+Chunk Type: recursive_split
+Chunk Index: 0
+Separators found: sentences
+Content:
+The blue-throated bee-eater (Merops viridis) is a bird with blue, green and brown plumage. It is one of two bee-eater species found in Singapore.DescriptionThe blue-throated bee-eater is recognisable by its bright blue throat, chestnut head and back, and black eye stripe. Its upperparts and wing feathers are predominantly green, while its lower back, rump and tail are a brilliant blue. Adults have distinctive long tail feathers. Juveniles lack the long tail feathers and have a bluish green head....
+--------------------------------------------------
+
+--- CHUNK 2 ---
+Source: Singapore Infopedia
+Title: Blue-throated bee-eater
+Tokens: 123
+Chunk Type: recursive_split
+Chunk Index: 1
+Separators found: sentences
+Content:
+. They are known to look out for insects from a vantage point such as bare branches, swooping down and catching the prey while in flight. Smaller insects are eaten on the wing, while dangerous prey are branch-swiped and have their stings removed by rubbing them on a perch before being consumed. The bird occasionally catches small lizards and fishes.5Distribution and HabitatBlue-throated bee-eaters can be found in southern China and most of Southeast Asia. They occur in secondary forests, scrubs,...
+--------------------------------------------------
+
+--- CHUNK 3 ---
+Source: Singapore Infopedia
+Title: Blue-throated bee-eater
+Tokens: 348
+Chunk Type: recursive_split
+Chunk Index: 2
+Separators found: sentences
+Content:
+. They occur in secondary forests, scrubs, old plantations and parklands.They breed in Singapore, with most migrating to Indonesia from September onwards. They are one of two bee-eater species in Singapore, the other being the blue-tailed bee-eater (Merops philippinus) which is a common winter visitor to Singapore.6Other FactsThe blue-throated bee-eater is featured on the Singapore $100 notes of the “Bird Series” currency notes released by the Monetary Authority of Singapore between 1976 and 198...
+--------------------------------------------------
+
+--- CHUNK 4 ---
+Source: Singapore Infopedia
+Title: Blue-throated bee-eater
+Tokens: 413
+Chunk Type: recursive_split
+Chunk Index: 3
+Separators found: sentences
+Content:
+. London: Christopher Helm, pp. 92-­93, 277-­279. (Call no.: R 598.892 FRY)2. Madoc, G. C. (1947). An introduction to Malayan birds. Kuala Lumpur: Malayan Nature, pp. 99­-100. (Call no.: RCLOS 598.29595 MAD-[GBH])3. Yong, D. L., & Lim, K. C. (2016). A naturalist's guide to the birds of Singapore. Oxford, England: John Beaufoy Publishing, p. 99. (Call no.: RSING 598.095957 YON); Robson, C. (2011). A field guide to the birds of South-East Asia. London: New Holland, pp. 381-­382. (Call no.: RSING 5...
+--------------------------------------------------
+
+--- CHUNK 5 ---
+Source: Singapore Infopedia
+Title: Blue-throated bee-eater
+Tokens: 360
+Chunk Type: recursive_split
+Chunk Index: 4
+Separators found: sentences
+Content:
+. 92-­93, 277-­279. (Call no.: R 598.892 FRY)6. Yong, D. L., & Lim, K. C. (2016). A naturalist's guide to the birds of Singapore. Oxford, England: John Beaufoy Publishing, p. 99. (Call no.: RSING 598.095957 YON)7. Monetary Authority of Singapore. (2016). Notes. Retrieved 2016, June 15 from the Monetary Authority of Singapore website: http://www.mas.gov.sg/currency/circulation-currency/notes.aspx8. CS Philathelic Agency. (n.d.). Singapore Stamps 1992. Retrieved 2016, June 15 from CS Philathelic A...
+--------------------------------------------------
+
+... and 24147 more chunks of type infopedia
+

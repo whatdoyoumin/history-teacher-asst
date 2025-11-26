@@ -7,3 +7,6 @@ env/
 /__pycache__/
 **/__pycache__/
 
+
+**/nhb_vectorstore/
+**/__pycache__/

@@ -1,0 +1,139 @@
+LARGE CHUNK INSPECTION - NO TRUNCATION
+======================================
+Chunk size: 2800 chars (target 700 tokens)
+Chunk overlap: 500 chars (125 tokens)
+Total chunks: 12428
+Average tokens: 613.8
+Token range: 0 - 3044
+
+
+================================================================================
+SAMPLE CHUNK 1
+Source: Singapore Infopedia
+Title: Tiong Bahru
+Tokens: 617
+Type: large_split
+Character length: 2588
+================================================================================
+COMPLETE CONTENT:
+. These four storey post-war flats were different from the original pre-war flats. They were built as per an “open development” concept, which meant they were surrounded by open spaces and served by footpaths. Located along Seng Poh Road towards Tiong Bahru Road and Boon Tiong Road, these flats were very popular and by the end of the 1950s, an estimated 17,000 people were living in them.21Tiong Bahru under the Housing Development BoardWhen the People’s Action Party came into power in 1959, it replaced the SIT with the Housing Development Board (HDB).22 To lead the government’s effort to address the acute housing shortage problem, the new housing board announced a massive five-year plan that included a target to build 10,000 low-cost flats by 1961.23 About 900 of these flats were located in Tiong Bahru.24In March 1965, then Minister for National Development, Lim Kim San announced that all 823 pre-war flats in Tiong Bahru would be sold. Prices were set between $10,000 for a two-room flat and $22,100 for a four-room unit. The sale was to enable the residents who had been staying in these flats to be home owners rather than tenants. At the time the sale was announced, these residents were paying about $34 to $40 per month.25 In 1972, HDB extended this scheme to tenants of the post-war flats.26Renewal and conservationUntil the 1980s, Tiong Bahru was seen as an estate with a greying population and facilities. The 1990 Singapore Census of Population showed that 31.8 percent of residents were aged 45 and above. However, redevelopment and an influx of new residents changed the estate’s demographics in the early 1990s. A shopping mall, Mass Rapid Transit station, new public housing and private condominiums sprang up in the area.27 In 1995, 16 blocks of flats built in 1952 were chosen for the first Selective En-Bloc Redevelopment Scheme (SERS).28 Located opposite Tiong Bahru Plaza, the 384 units were acquired by the government and redeveloped into 1,402 new units.29 Besides the post-war flats, Tiong Bahru witnessed a series of development recently. This included 20 blocks of pre-war SIT flats being granted conservation status by the Urban Redevelopment Authority in 2003, and the S$16.8 million redevelopment of Tiong Bahru market, which was opened in 1951, from 2004 to 2006 at a cost of S$16.8 million.30 Chinese firm Hang Huo Enterprise developed two blocks of conservation flats into the S$45 million Link Hotel, which was completed in 2007.31 Fires There were numerous outbreaks of fire in Tiong Bahru before the development of modern housing in the estate
+================================================================================
+
+================================================================================
+SAMPLE CHUNK 2
+Source: Singapore Infopedia
+Title: National Police Cadet Corps
+Tokens: 528
+Type: large_split
+Character length: 2556
+================================================================================
+COMPLETE CONTENT:
+The National Police Cadet Corps (NPCC) is a youth uniformed group in Singapore supported by the Singapore Police Force (SPF) and the Ministry of Education (MOE).1 It was set up in 1959 as the Police Cadet Corps (PCC), against the backdrop of nation-building to break down the barrier between the people and the police, and at the same time strengthen the sense of discipline and civic responsibility in youths.2 The corps officially took on its current name on 20 July 1971, and it has been a compulsory co-curricular activity for secondary schools since 1975.3 Currently one of the largest uniformed groups in Singapore, its membership comprises secondary school students, as well as adult and youth volunteers from the education service, tertiary institutions and members of public.4EstablishmentWhen Singapore became a self-governing state under British rule in 1959, the society was suffering from serious problems of law and order.5 There were tension and mounting hatred between the community and the police force, and riots and unlawful activities were prevalent.6 Vulnerable youths were targeted as recruits for these activities, and schools were plagued by secret societies.7As part of the effort to overcome these security threats, the idea of establishing the PCC was first proposed by then Commissioner of Police A. E. G. Blades.8 There were several reasons for setting up the PCC. Firstly, it aimed to break down the barrier between the people and the police to achieve better cooperation between the two parties. Secondly, the PCC would help strengthen the sense of discipline and civic responsibility in youths, thereby developing their moral character.9 Thirdly, by setting up a police-linked movement in schools, the authorities also hoped that more youths would join the regular police force upon completion of their education.10The first PCC unit was formed on 8 May 1959 in Bartley Secondary School as a pilot project.11 It comprised 30 boys led by Victor Seah, a schoolteacher cum training officer of the Volunteer Special Constabulary (VSC) – a component of the police force comprising volunteers vested with police officers’ powers.12By 1961, the PCC was deemed a viable youth movement by the authorities.13 To provide for the official establishment of the new corps with recruitment from secondary schools, the Police Cadet Corps Bill was passed by the Legislative Assembly on 24 May 1961 and enacted on 2 June 1961.14 The PCC was initially placed under the command of the VSC, with the VSC commandant doubling as the PCC commandant
+================================================================================
+
+================================================================================
+SAMPLE CHUNK 3
+Source: Singapore Infopedia
+Title: Christopher Chia
+Tokens: 155
+Type: large_split
+Character length: 627
+================================================================================
+COMPLETE CONTENT:
+. (1997–). Annual reports. Singapore: National Library Board.(Call no.: RSING 027.05957 SNLBAR)National Library Board. (1999). National Library Board. Singapore: National Library Board.(Call no.: RSING 027.55957 SIN-[LIB])Yeoh, J. (1999). Books to bytes: Journeying with the National Library. Singapore: National Library Board.(Call no.: RSING 027.095957 BOO-[LIB])The information in this article is valid as at 2016 and correct as far as we are able to ascertain from our sources. It is not intended to be an exhaustive or complete history of the subject. Please contact the Library for further reading materials on the topic.
+================================================================================
+
+================================================================================
+SAMPLE CHUNK 4
+Source: Singapore Infopedia
+Title: National AIDS Control Programme
+Tokens: 342
+Type: large_split
+Character length: 1263
+================================================================================
+COMPLETE CONTENT:
+. Retrieved from The Straits Times website:26. Action for AIDS Singapore, “Fund for the Arts.”Further resourcesAction for Aids Singapore, The Act: An AFA Publication (Singapore: Action for Aids Singapore, 1991). (Call no. RSING 362.1969792005 A)“Anti-Aids Campaign Focuses on Teens,” Straits Times, 5 December 1988, 21. (From NewspaperSG)  Clive Wing, A Family Guide to HIV & AIDS in Malaysia and Singapore (Malaysia: Southbound Sendirian Berhad, 1991). (Call no. RSING 616.9792 WIN) Ministry of Health, Singapore, Handbook on Prevention of HIV Transmission in the Health Care Setting (Singapore: Ministry of Health, 1991). (Call no. RCLOS 614.5993 HAN)Ministry of Health, Singapore, We Have AIDS (Singapore: Ministry of Health, 1991). (Call no. RSING 616.979200222 WE)  Serena Toh, “Group to Hold Fortnight on Aids and Safer Sex,” Straits Times, 16 August 1989, 22. (From NewspaperSG)  Vivienne Khoo, “Aids Fighters Shift into Top Gear,” Straits Times, 1 December 1991, 3. (From NewspaperSG)The information in this article is valid as of December 2020 and correct as far as we are able to ascertain from our sources. It is not intended to be an exhaustive or complete history of the subject. Please contact the Library for further reading materials on the topic.
+================================================================================
+
+================================================================================
+SAMPLE CHUNK 5
+Source: Singapore Infopedia
+Title: South East Asia Cultural Festival
+Tokens: 850
+Type: large_split
+Character length: 2778
+================================================================================
+COMPLETE CONTENT:
+. It declared independence from British rule on 31 August 1963, before merging with Malaya, Sarawak and North Borneo to form the Federation of Malaysia on 16 September that year.20AuthorValerie ChewReferences1. “A Historic Event, Milestone of an Era Says Rajaratnam,” Straits Times, 8 August 1963, 9. (From NewspaperSG)2. “Theatre Opening Heralds New Era in S.-E. Asia,” Straits Times, 8 August 1963, 9. (From NewspaperSG); South-East Asia Cultural Festival: [Souvenir Programme] (Singapore: Ministry of Culture, 1963) (Call no. RCLOS 793.3195 SOU)3. “Theatre Opening Heralds.”4. “National Unity and Closer Understanding – Theme of Festival,” Straits Times, 8 August 1963, 9. (From NewspaperSG)5. State of Singapore Annual Report 1963 (Singapore: Government Printing Office, 1965), 265. (Call no. RCLOS 959.57 SSAR-[HYT]); “Problems Dogged the Theatre from the Start,” Straits Times, 8 January 1984, 19. (From NewspaperSG)6. . “Theatre Opening Heralds.”7. Jackie Sam, “Dazzling Finale to South-East Asian Festival,” Straits Times, 16 August 1963, 4. (From NewspaperSG)8. “Venue of Next Festival,” Straits Times, 17 August 1963, 4. (From NewspaperSG)9. Lee Khoon Choy, “Struggle for Power,” in On the Beat to the Hustings: An Autobiography (Singapore: Times Books International, 1988), 71–72. (Call no. RSING 320.95957 LEE); Patricia Goh, “Yearning for More Regional Festivals,” Business Times, 2 September 1980, 6. (From NewspaperSG)10. “Boost for ASEAN Mass Media,” Singapore Herald, 29 October 1970, 6; “Manila to Host an ASEAN Seminar on Mass Media,” Straits Times, 20 May 1971, 8. (From NewspaperSG)11. Violet Oon, “Big Plans for ASEAN Art,” New Nation, 15 April 1972, 2. (From NewspaperSG)12. Khng Eu Meng, “Asean Dances for Festival,” New Nation, 23 January 1981, 12–13. (From NewspaperSG)13. South-East Asia Cultural Festival”; “‘Greatest Show in the East’ Opens in Singapore Today,” Straits Times, 8 August 1963, 22. (From NewspaperSG)14. “National Unity and Closer Understanding.”15. Sam, “Dazzling Finale to South-East Asian Festival”; “National Unity and Closer Understanding”; “The Theatre,” Straits Times, 31 May 1964, 11. (From NewspaperSG)16. “Photos and Art from 11 Asian Lands on Display,” Straits Times, 8 August 1963, 4. (From NewspaperSG)17. “400 for First SE-Asia Cultural Festival,” Straits Times, 20 June 1963, 16. (From NewspaperSG)18. Judith Yong, “600 Find All laid On at Festival Village,” Straits Times, 15 August 1963, 13. (From NewspaperSG)19. “National Unity and Closer Understanding.”20. “Towards a National Culture,” Singapore Free Press, 11 October 1961, 6; “Lee: We Are free!” Straits Times, 1 September 1963, 1; “Up Goes the Flag,” Straits Times, 17 September 1963, 1; Felix Abisheganadan, “Hail Malaysia!” Straits Times, 16 September 1963, 4
+================================================================================
+
+================================================================================
+SAMPLE CHUNK 6
+Source: Singapore Infopedia
+Title: National service: Later years
+Tokens: 567
+Type: large_split
+Character length: 2619
+================================================================================
+COMPLETE CONTENT:
+. As in the case of BMT, recruits are assigned to different versions of the POBC and BRT according to medical status and fitness levels.22Following the completion of basic NS training, NSFs may be sent for vocational training before being deployed in the units – such as logistics, air force and navy units for those who have completed BMT. Those identified during BMT and BRT to possess leadership potential are selected for officer or specialist training.23Under the mono-intake system introduced in the early 1980s, NSFs assigned to units such as combat engineer and commando in the SAF are trained and remain with their cohort in their respective units throughout the entire period of full-time NS.24Operationally Ready National ServicemenNSmen were formerly known as reservists. The term “Operationally Ready National Servicemen” – with “NSmen” as the official short form – was adopted on 1 January 1994 and, correspondingly, the reservist units were renamed NS units. As these citizen soldiers account for some 80 percent of Singapore’s armed forces, the name change aimed to emphasise their vital role as combat-ready frontline troops, and not a force held in reserve.25Length of serviceWhen NS was introduced in 1967, male Singaporeans who completed full-time NS were required to undergo NSmen training for 10 years, and their NS liability continued until the age of 40, whichever was later.26When the Enlistment Act came into force on 1 August 1970, the maximum age for NS liability was extended from 40 to 50 for officers and persons with special skills required by the SAF.27In 1983, the training cycle of NSmen was increased from 10 to 13 years. The three-year extension was made as Singapore’s nationwide family planning programme had resulted in lower birth rates, which in turn led to a decline in the number of NSFs.28 Over two decades later in 2006, the in-camp training for NSmen was shortened back to 10 years – a result of the SAF’s greater reliance on superior technology and less on large numbers of soldiers, as well as an expected increase in the annual intake of NSFs due to more males born between 1988 and 1997.29Measures for maintenance of physical fitness levelsIn 1980, the Ministry of Defence introduced the Individual Physical Proficiency Test (IPPT) to keep NSmen physically fit.30 NSmen were initially required to take the IPPT twice per year, and those who failed the test had to undergo a physically intensive seven- or 10-day in-camp remedial programme known as residential training.31The IPPT and remedial programme for the less fit have undergone a series of refinements over time
+================================================================================
+
+================================================================================
+SAMPLE CHUNK 7
+Source: Singapore Infopedia
+Title: Lion’s head symbol
+Tokens: 184
+Type: large_split
+Character length: 796
+================================================================================
+COMPLETE CONTENT:
+. (2014). The lion head symbol. Retrieved 2016, June 10 from National Heritage Board website: http://www.nhb.gov.sg/resources/national-symbols/the-lion-head-symbol9. National Heritage Board. (2014). The lion head symbol. Retrieved 2016, June 10 from National Heritage Board website: http://www.nhb.gov.sg/resources/national-symbols/the-lion-head-symbol10. National Heritage Board. (2014). The lion head symbol. Retrieved 2016, June 10 from National Heritage Board website: http://www.nhb.gov.sg/resources/national-symbols/the-lion-head-symbolThe information in this article is valid as at 2016 and correct as far as we can ascertain from our sources. It is not intended to be an exhaustive or complete history of the subject. Please contact the library for further reading materials on the topic.
+================================================================================
+
+================================================================================
+SAMPLE CHUNK 8
+Source: Roots Website
+Title: The Story Of Gold In Singapore
+Tokens: 599
+Type: large_split
+Character length: 2706
+================================================================================
+COMPLETE CONTENT:
+Gold also featured strongly in the celebration of milestones in Singapore's history, through the use of the precious metal in commemorative coins and medals to convey the occasions' enduring significance. Such commemorative items include the 150-dollar gold coin issued in 1969 on the 150th anniversary of Singapore's founding, and the pendant medallion for the Mayoral Chain of Office to mark Singapore's city status conferred in 1951. Both pieces are historically significant: the former was the first gold coin issued by the Board of Commissioners of Currency and minted by the Singapore Mint, while the latter was commissioned by the Chinese community in Singapore but rejected by Singapore's then-Mayor Ong Eng Guan, who banished it together with the Mace of the City of Singapore, which he termed a â€œcolonial relicâ€.
+The story of Singapore gold, however, is not complete without an understanding of the history of the goldsmith craft and the many goldsmith shops that populated areas like South Bridge Road from the early 20th century onwards. Both subjects were explored at the exhibition, with an emphasis on the process of local gold-work and the unique culture of buying and selling gold in Singapore. It thus becomes clear that while the universal appeal of gold is evident in both the Ukrainian collection and the Singapore selection, its unique place in each culture and history cannot be overstated.
+The earliest gold found in Singapore was of Javanese origin, attesting to Singapore's pre-modern beginnings as a 14th century settlement under the Majapahit empire. This ear pendant is crafted to depict the Shankha, the conch shell-shaped emblem of the Hindu god Vishnu.
+Conch shell-shaped ear pendant, 11th-14th century CE (Java). Gold.
+Collection of Asian Civilisations Museum, National Heritage Board. Gift of Mr and Mrs Andy Ng. L2 x W1.5cm.
+Kerosang or brooches were popularly worn by Peranakan ladies as fasteners for their blouse. This brooch set is linked by chains and is set a jour with diamonds to form a beautiful bird motif with accompanying lush foliage.
+Kerosang set, 19th century (Singapore). Gold, diamonds.
+Collection of Asian Civilisations Museum, National Heritage Board. H19 x W3.7 x D1cm, H5.2 x W3.7 x D1cm.
+The pendant medallion for the Mayoral Chain of Office was commissioned by the Chinese community in Singapore to commemorate Singapore's city status, conferred in 1951. The medallion features the coat of arms of the City of Singapore, and the motto â€œMajulah Singapuraâ€ (Onward Singapore), which has since been adopted as the title of Singapore's national anthem.
+Pendant medallion for the Mayoral Chain of Office, 1958 (Singapore). Gold, enamel.
+================================================================================
+
+================================================================================
+SAMPLE CHUNK 9
+Source: Singapore Infopedia
+Title: Ng Yi-Sheng
+Tokens: 640
+Type: large_split
+Character length: 2404
+================================================================================
+COMPLETE CONTENT:
+. In 2019, he was also awarded Best Literary Work at the Singapore Book Awards for Lion City.36   In 2005, Straits Times identified him as one of the “50 Young People to Look Out For”.37 He was also listed in the same newspaper’s “Power List 2007: Faces to Watch” and as one of the “30 Under 30” promising young people in the arts in 2008.38   Single-authored books2006: SQ21: Singapore Queers in the 21st Century; last boy 392008: Eating Air 402016: Loud Poems for a Very Obliging Audience412017: A Book of Hims422018: Lion City432020: Black Waters, Pink Sands44  Anthologies 1996: First Words A Selection of Works by Young Writers in Singapore (co-editor)45 2000: No Other City: The Ethos Anthology of Urban Poetry; Onewinged: An Anthology of Young Writing (project editor)46 2002: Love Gathers All: The Philippines-Singapore Anthology of Love Poetry47 2003: 5 under 25: Prize-Winning Plays from the Writers’ Lab48 2008: Over There: Poems from Singapore and Australia492010: GASPP: A Gay Anthology of Singaporean Poetry and Prose (co-editor)502013: Stories in the End; Eastern Heathens: An Anthology of Subverted Asian Folklore (co-editor)512016: Heat: A Southeast Asian Urban Anthology (co-editor); Forty-Four Winning Plays from the TheatreWorks 24-Hour Playwriting Competition (co-editor)522018: SingPoWriMo 2018: The Anthology (co-editor)532019: Sanctuary Short Fiction from Queer Asia542021: EXHALE: An Anthology of Queer Singapore Voices (co-editor); A Mosque in the Jungle: Classic Ghost Stories by Othman Wok (editor)55Plays 1998: Hungry, Theatreworks56 1999: Redhill Blues, Creative Arts Programme Alumni; Snake, Stage Right57 2006: Serve, The Ordinary Theatre58 2007: 251, Toy Factory Theatrical Productions; Georgette, Musical Theatre Ltd; Frostbite, Short and Sweet Singapore59 2008: The Last Temptation of Stamford Raffles, Wild Rice; Reservoir, TheatreWorks60 2009: Bird Call, Arts Fission612012: The Lan Fang Chronicles, Choy Ka Fai; Perfection of 10, Sean Tobin622016: Painted Shadows: A Queer Haunting of the National Gallery, The Substation632019: Ayer Hitam: A Black History of Singapore; The Vault: Desert Blooms, Centre 4264Translations2012: The New Village(co-translator)65Achievements 1996: First prize, Ngee Ann Polytechnic Short Story Writing Competition66 1998: Fourth prize, Commonwealth Essay Writing Competition; First prize, SPH-TheatreWorks 24-hour Playwriting Competition
+================================================================================
+
+================================================================================
+SAMPLE CHUNK 10
+Source: Roots Website
+Title: Copy After Copy Some Thoughts On Authenticating Chinese Paintings
+Tokens: 324
+Type: large_split
+Character length: 1423
+================================================================================
+COMPLETE CONTENT:
+The Tradition of Copying
+Copying is a common method of art training in many cultures. This is especially so for the ancient tradition of Chinese painting also known as maobi hua æ¯›ç¬”ç”» or shuimo hua æ°´å¢¨ç”». The tools used for such paintings (ink and colour pigments applied with a brush on paper or silk) have remained largely unchanged over 3,000 years.
+In China, copying is a commonly accepted means of learning painting and calligraphy. As early as the sixth century, Xie He è°¢èµ« had mentioned the copying of old masterpieces as one of the Six Laws or Principles of Chinese painting aesthetics.4 Closer to our time, there is a well-known episode in the 1940s when Zhang Daqian and Xie Zhiliu spent nearly a year to document the Dunhuang cave murals in Gansu province by painting life-size reproductions. Interestingly, the murals themselves were also the result of copying in ancient times. The paintings' outlines were initially produced through stencils. Relying on these stencilled outlines, Dunhuang artists then painted the final images directly on the walls. Zhang Daqian's remarkable copying skills have given rise to a number of enduring controversies. One of the most prominent is the case of The Riverbank â€“ a painting attributed to the 10th century master Dong Yuan by its owner, the Metropolitan Museum of Art in New York, but which some recent scholars have suggested is a modern fake by Zhang.5
+================================================================================
