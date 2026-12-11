@@ -4,9 +4,9 @@ env/
 .env
 /chroma_db/
 /faiss_index_infopedia/
-/__pycache__/
-**/__pycache__/
+__pycache__/
+*.py[cod]
 
+.ipynb_checkpoints/
 
 **/nhb_vectorstore/
-**/__pycache__/

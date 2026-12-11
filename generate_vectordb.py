@@ -94,6 +94,10 @@ faiss_index = FAISS.from_texts(
 )
 
 # Step 7: Save the FAISS Vector Store
+# faiss_index_infopedia keeps the previous output path.
+# nhb_vectorstore is the folder History_Assistant.py loads locally.
 faiss_index.save_local("faiss_index_infopedia")
+faiss_index.save_local("nhb_vectorstore")
 
 print(f"✅ Vector database created successfully! Total documents stored: {len(chunks)}")
+print("Saved to faiss_index_infopedia/ and nhb_vectorstore/")

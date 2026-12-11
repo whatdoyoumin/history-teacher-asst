@@ -22,11 +22,11 @@ from datetime import datetime,timezone
 # Load environment variables
 if load_dotenv('.env'):
    #for local development
-   OPENAI_API_KEY = os.getenv('GOVTEXT_API_KEY')
+   OPENAI_API_KEY = os.getenv('OPENAI_API_KEY')
 else:
-   OPENAI_API_KEY = os.getenv('GOVTEXT_API_KEY')
+   OPENAI_API_KEY = os.getenv('OPENAI_API_KEY')
 if not OPENAI_API_KEY:
-    st.error("GOVTEXT_API_KEY not found in secrets.")
+    st.error("OPENAI_API_KEY not found in secrets.")
     st.stop()
 
 st.set_page_config(layout="wide")
