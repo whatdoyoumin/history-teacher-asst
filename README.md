@@ -2,6 +2,25 @@
 
 A Retrieval-Augmented Generation (RAG) web application built with Streamlit that helps teachers prepare Singapore history lessons. Educators enter a topic or question (e.g., *"Who is the founder of Singapore?"*), and the app retrieves relevant passages from local historical archives and school textbooks—falling back to live web search when local similarity scores are low—to generate multiple historical perspectives and classroom discussion questions with citations.
 
+## Project Structure
+history-teacher-asst/
+├── History_Assistant.py          # Main Streamlit UI, hybrid RAG pipeline, and S3 logging
+├── generate_vectordb.py          # Offline script to embed corpora and build the FAISS index
+├── nhb_vectorstore/              # Local FAISS index artifacts (index.faiss, index.pkl)
+├── util/
+│   ├── llm_util.py               # Prompt templates (ANSWER_QUESTION_PROMPT) & evaluate_sources()
+│   └── utility.py                # Credential verification & custom CSS modifiers
+├── data/
+│   ├── roots_sg_articles_cleaned.csv
+│   ├── infopedia.pickle
+│   ├── textbooks.pkl
+│   └── Data Exploration.ipynb    # Initial corpus cleaning and exploration
+├── Database Exploration/
+│   ├── VectorDB Creation.ipynb   # FAISS indexing experiments
+│   └── vectordb_combined.ipynb   # Chroma & Pinecone evaluation notebooks
+├── requirements.txt              # Python dependencies
+└── .gitignore                    # Excludes .env, venv, and local cache files
+
 ## How a Query Works
 
 When a user submits a question in the Streamlit UI (`History_Assistant.py`), the application executes a hybrid RAG pipeline:
@@ -32,31 +51,9 @@ When a user submits a question in the Streamlit UI (`History_Assistant.py`), the
 - **LLM Inference:** GPT-4o via GovText API Gateway
 - **Storage, Logging & Hosting:** AWS S3 (index artifacts & JSON query/feedback logs) + **AWS ECS Fargate**
 
-## Project Structure
+## Mermaid Diagram
 
-```text
-history-teacher-asst/
-├── History_Assistant.py          # Main Streamlit UI, hybrid RAG pipeline, and S3 logging
-├── generate_vectordb.py          # Offline script to embed corpora and build the FAISS index
-├── nhb_vectorstore/              # Local FAISS index artifacts (index.faiss, index.pkl)
-├── util/
-│   ├── llm_util.py               # Prompt templates (ANSWER_QUESTION_PROMPT) & evaluate_sources()
-│   └── utility.py                # Credential verification & custom CSS modifiers
-├── data/
-│   ├── roots_sg_articles_cleaned.csv
-│   ├── infopedia.pickle
-│   ├── textbooks.pkl
-│   └── Data Exploration.ipynb    # Initial corpus cleaning and exploration
-├── Database Exploration/
-│   ├── VectorDB Creation.ipynb   # FAISS indexing experiments
-│   └── vectordb_combined.ipynb   # Chroma & Pinecone evaluation notebooks
-├── requirements.txt              # Python dependencies
-└── .gitignore                    # Excludes .env, venv, and local cache files
-
-
-## System Architecture & Query Flow
-
-```mermaidgit
+```mermaid
 flowchart TD
     subgraph Startup ["1. App Startup (load_vectorstore)"]
         S3[(AWS S3 Bucket)] -. "Downloads index.faiss & index.pkl\n(if not cached locally)" .-> LocalIdx[(nhb_vectorstore/\nLocal FAISS Index)]
