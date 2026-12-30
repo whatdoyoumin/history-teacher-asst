@@ -1,8 +1,9 @@
-# History Teaching Assistant
+# History Teaching Assistant with Langchain
 
 A Retrieval-Augmented Generation (RAG) web application built with Streamlit that helps teachers prepare Singapore history lessons. Educators enter a topic or question (e.g., *"Who is the founder of Singapore?"*), and the app retrieves relevant passages from local historical archives and school textbooks—falling back to live web search when local similarity scores are low—to generate multiple historical perspectives and classroom discussion questions with citations.
 
 ## Project Structure
+```
 history-teacher-asst/
 ├── History_Assistant.py          # Main Streamlit UI, hybrid RAG pipeline, and S3 logging
 ├── generate_vectordb.py          # Offline script to embed corpora and build the FAISS index
@@ -20,7 +21,7 @@ history-teacher-asst/
 │   └── vectordb_combined.ipynb   # Chroma & Pinecone evaluation notebooks
 ├── requirements.txt              # Python dependencies
 └── .gitignore                    # Excludes .env, venv, and local cache files
-
+```
 ## How a Query Works
 
 When a user submits a question in the Streamlit UI (`History_Assistant.py`), the application executes a hybrid RAG pipeline:
@@ -50,6 +51,13 @@ When a user submits a question in the Streamlit UI (`History_Assistant.py`), the
 - **Web Search Fallback:** Tavily API (`TavilyClient`)
 - **LLM Inference:** GPT-4o via GovText API Gateway
 - **Storage, Logging & Hosting:** AWS S3 (index artifacts & JSON query/feedback logs) + **AWS ECS Fargate**
+
+## Workflow
+![workflow screenshot](img/image.png)
+
+![workflow screenshot2](img/image2.png)
+
+
 
 ## Mermaid Diagram
 
